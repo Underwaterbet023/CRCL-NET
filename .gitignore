@@ -1,0 +1,42 @@
+
+# Python environments
+.venv/
+.venv-esmfold/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Model checkpoints and large weights
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Experimental structure files (kept locally initially)
+data/structures/
+
+# Unknown empty temporary file
+/0.26.0

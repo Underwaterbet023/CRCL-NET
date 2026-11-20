@@ -1,0 +1,53 @@
+cif_file,pdb_id,expected_protein_name,expected_name_found,auth_chain_id,label_chain_id,dataset_protein_name,name_match,dataset_sequence_length,polymer_sequence_length,coordinate_sequence_length,unresolved_residue_count_estimate,polymer_coordinate_identity,polymer_coordinate_coverage,sequence_identity,dataset_coverage,structure_coverage,aligned_residues,identical_residues,alignment_score,is_representative_chain,mapping_status,mapping_warning
+2002949_0000_6MRR.cif,6MRR,2002949_0000,True,A,A,2002949_0000,True,65,68,68,0,1.0,1.0,1.0,1.0,0.9558823529411765,65,65,324.0,True,expected_name_sequence_match,
+2003169_S953_6NUK.cif,6NUK,2003169_S953,True,A,A,2003169_S953,True,85,104,101,3,1.0,0.9711538461538461,1.0,1.0,0.8415841584158416,85,85,420.0,True,expected_name_sequence_match,
+2003169_S953_6NUK.cif,6NUK,2003169_S953,True,B,B,2003169_S953,True,85,104,99,5,1.0,0.9519230769230769,1.0,0.9764705882352941,0.8383838383838383,83,83,396.5,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+2003265_s008_6MSP.cif,6MSP,2003265_s008,True,A,A,2003265_s008,True,80,97,97,0,1.0,1.0,1.0,1.0,0.8247422680412371,80,80,403.0,True,expected_name_sequence_match,
+2003333_0006_6MRS.cif,6MRS,2003333_0006,True,A,A,2003333_0006,True,75,77,77,0,1.0,1.0,1.0,1.0,0.974025974025974,75,75,372.0,True,expected_name_sequence_match,
+BB1_6D0T.cif,6D0T,BB1,True,A,A,BB1,True,112,120,111,9,1.0,0.925,1.0,0.9910714285714286,1.0,111,111,587.0,True,expected_name_sequence_match,
+BB1_6D0T.cif,6D0T,BB1,True,B,B,BB1,True,112,120,109,11,1.0,0.9083333333333333,1.0,0.9732142857142857,1.0,109,109,576.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+BH_10_6E5C.cif,6E5C,BH_10,True,A,A,BH_10,True,78,78,78,0,1.0,1.0,1.0,1.0,1.0,78,78,403.0,True,expected_name_sequence_match,
+CA01_5E6G.cif,5E6G,CA01,True,A,A,CA01,True,114,136,113,23,1.0,0.8308823529411765,1.0,0.9912280701754386,1.0,113,113,560.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+CA01_5E6G.cif,5E6G,CA01,True,B,B,CA01,True,114,136,114,22,1.0,0.8382352941176471,1.0,0.9912280701754386,0.9912280701754386,113,113,560.0,True,expected_name_sequence_match,
+DA05_2N8I.cif,2N8I,DA05,True,A,A,DA05,True,95,100,100,0,1.0,1.0,1.0,1.0,0.95,95,95,481.0,True,expected_name_sequence_match,
+DA05R1_2N8W.cif,2N8W,DA05R1,True,A,A,DA05R1,True,104,104,104,0,1.0,1.0,1.0,1.0,1.0,104,104,526.0,True,expected_name_sequence_match,
+dcs_A_3_5KPH.cif,5KPH,dcs_A_3,True,A,A,dcs_A_3,True,76,85,85,0,1.0,1.0,1.0,1.0,0.8941176470588236,76,76,380.0,True,expected_name_sequence_match,
+dcs_A_4_4R80.cif,4R80,dcs_A_4,True,A,A,dcs_A_4,True,76,85,76,9,1.0,0.8941176470588236,1.0,1.0,1.0,76,76,372.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+dcs_A_4_4R80.cif,4R80,dcs_A_4,True,B,B,dcs_A_4,True,76,85,76,9,1.0,0.8941176470588236,1.0,1.0,1.0,76,76,372.0,True,expected_name_sequence_match,
+dcs_B_2_5KPE.cif,5KPE,dcs_B_2,True,A,A,dcs_B_2,True,110,120,120,0,1.0,1.0,1.0,0.990909090909091,0.9083333333333333,109,109,553.0,True,expected_name_sequence_match,
+dcs_C_1_ss_5TS4.cif,5TS4,dcs_C_1_ss,True,A,A,dcs_C_1_ss,True,106,110,101,9,1.0,0.9181818181818182,1.0,0.9433962264150944,0.9900990099009901,100,100,493.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+dcs_C_1_ss_5TS4.cif,5TS4,dcs_C_1_ss,True,B,B,dcs_C_1_ss,True,106,110,107,3,1.0,0.9727272727272728,1.0,1.0,0.9906542056074766,106,106,559.0,True,expected_name_sequence_match,
+dcs_C_1_ss_5TS4.cif,5TS4,dcs_C_1_ss,True,C,C,dcs_C_1_ss,True,106,110,104,6,1.0,0.9454545454545454,1.0,0.9811320754716981,1.0,104,104,550.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+dcs_C_1_ss_5TS4.cif,5TS4,dcs_C_1_ss,True,D,D,dcs_C_1_ss,True,106,110,89,21,1.0,0.8090909090909091,1.0,0.839622641509434,1.0,89,89,413.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+dcs_D_2_5L33.cif,5L33,dcs_D_2,True,A,A,dcs_D_2,True,104,108,106,2,1.0,0.9814814814814815,1.0,1.0,0.9811320754716981,104,104,549.0,True,expected_name_sequence_match,
+dcs_E_3_5TPJ.cif,5TPJ,dcs_E_3,True,A,A,dcs_E_3,True,121,125,122,3,1.0,0.976,1.0,1.0,0.9918032786885246,121,121,626.0,True,expected_name_sequence_match,
+dcs_E_4_5TRV.cif,5TRV,dcs_E_4,True,A,A,dcs_E_4,True,121,125,118,7,1.0,0.944,1.0,0.9669421487603306,0.9915254237288136,117,117,586.0,True,expected_name_sequence_match,
+Di-I_5_2KL8.cif,2KL8,Di-I_5,True,A,A,Di-I_5,True,76,85,85,0,1.0,1.0,1.0,1.0,0.8941176470588236,76,76,378.0,True,expected_name_sequence_match,
+Di-II_10_2KPO.cif,2KPO,Di-II_10,True,A,A,Di-II_10,True,99,110,110,0,1.0,1.0,1.0,1.0,0.9,99,99,484.0,True,expected_name_sequence_match,
+Di-III_14_2LN3.cif,2LN3,Di-III_14,True,A,A,Di-III_14,True,72,83,83,0,1.0,1.0,1.0,1.0,0.8674698795180723,72,72,359.0,True,expected_name_sequence_match,
+Di-IV_5_2LVB.cif,2LVB,Di-IV_5,True,A,A,Di-IV_5,True,101,112,112,0,1.0,1.0,1.0,1.0,0.9017857142857143,101,101,503.0,True,expected_name_sequence_match,
+Di-V_7_2LTA.cif,2LTA,Di-V_7,True,A,A,Di-V_7,True,99,110,110,0,1.0,1.0,1.0,1.0,0.9,99,99,490.0,True,expected_name_sequence_match,
+Fd_5A_3_2N2U.cif,2N2U,Fd_5A_3,True,A,A,Fd_5A_3,True,66,77,77,0,1.0,1.0,1.0,1.0,0.8571428571428571,66,66,330.0,True,expected_name_sequence_match,
+Fd_7S_6_2N2T.cif,2N2T,Fd_7S_6,True,A,A,Fd_7S_6,True,74,84,84,0,1.0,1.0,1.0,1.0,0.8809523809523809,74,74,377.0,True,expected_name_sequence_match,
+Fd_9A_11_2MQ8.cif,2MQ8,Fd_9A_11,True,A,A,Fd_9A_11,True,98,112,112,0,1.0,1.0,1.0,1.0,0.875,98,98,474.0,True,expected_name_sequence_match,
+H5_fold-0_Chantal_7BQM.cif,7BQM,H5_fold-0_Chantal,True,A,A,H5_fold-0_Chantal,True,90,99,99,0,1.0,1.0,1.0,1.0,0.9090909090909091,90,90,449.0,True,expected_name_sequence_match,
+H5_fold-0_Elsa_7DNS.cif,7DNS,H5_fold-0_Elsa,True,A,A,H5_fold-0_Elsa,True,90,97,90,7,1.0,0.9278350515463918,1.0,1.0,1.0,90,90,450.0,True,expected_name_sequence_match,
+H5_fold-0_Elsa_7DNS.cif,7DNS,H5_fold-0_Elsa,True,B,B,H5_fold-0_Elsa,True,90,97,88,9,1.0,0.9072164948453608,1.0,0.9777777777777777,1.0,88,88,439.0,False,expected_name_sequence_match,Not selected: another chain ranked higher for this CIF.
+H6_fold-C_Rei_7BQN.cif,7BQN,H6_fold-C_Rei,True,A,A,H6_fold-C_Rei,True,112,121,121,0,1.0,1.0,1.0,1.0,0.9256198347107438,112,112,556.0,True,expected_name_sequence_match,
+H6_fold-U_Nomur_7BQS.cif,7BQS,H6_fold-U_Nomur,True,A,A,H6_fold-U_Nomur,True,113,122,122,0,1.0,1.0,1.0,1.0,0.9262295081967213,113,113,541.0,True,expected_name_sequence_match,
+H6_fold-Z_Gogy_7BQQ.cif,7BQQ,H6_fold-Z_Gogy,True,A,A,H6_fold-Z_Gogy,True,121,130,130,0,1.0,1.0,1.0,1.0,0.9307692307692308,121,121,606.0,True,expected_name_sequence_match,
+H7_fold-K_Mussoc_7BQR.cif,7BQR,H7_fold-K_Mussoc,True,A,A,H7_fold-K_Mussoc,True,128,137,137,0,1.0,1.0,1.0,1.0,0.9343065693430657,128,128,616.0,True,expected_name_sequence_match,
+NF1-14_7BPL.cif,7BPL,NF1-14,True,A,A,NF1-14,True,101,110,110,0,1.0,1.0,1.0,1.0,0.9181818181818182,101,101,505.0,True,expected_name_sequence_match,
+NF2-02_7BPM.cif,7BPM,NF2-02,True,A,A,NF2-02,True,66,76,76,0,1.0,1.0,1.0,1.0,0.868421052631579,66,66,325.0,True,expected_name_sequence_match,
+NF3-03_7BQE.cif,7BQE,NF3-03,True,A,A,NF3-03,True,99,110,110,0,1.0,1.0,1.0,1.0,0.9,99,99,485.0,True,expected_name_sequence_match,
+NF4-04_7BQC.cif,7BQC,NF4-04,True,A,A,NF4-04,True,114,125,125,0,1.0,1.0,1.0,1.0,0.912,114,114,559.0,True,expected_name_sequence_match,
+NF5-03_7BPP.cif,7BPP,NF5-03,True,A,A,NF5-03,True,100,109,109,0,1.0,1.0,1.0,1.0,0.9174311926605505,100,100,498.0,True,expected_name_sequence_match,
+NF6-02_7BQB.cif,7BQB,NF6-02,True,A,A,NF6-02,True,97,106,106,0,1.0,1.0,1.0,1.0,0.9150943396226415,97,97,466.0,True,expected_name_sequence_match,
+NF7-04_7BPN.cif,7BPN,NF7-04,True,A,A,NF7-04,True,115,124,124,0,1.0,1.0,1.0,1.0,0.9274193548387096,115,115,563.0,True,expected_name_sequence_match,
+NF8-01_7BQD.cif,7BQD,NF8-01,True,A,A,NF8-01,True,79,88,88,0,1.0,1.0,1.0,1.0,0.8977272727272727,79,79,391.0,True,expected_name_sequence_match,
+Pl2x3_BP_7_4J29.cif,4J29,Pl2x3_BP_7,True,A,A,Pl2x3_BP_7,True,125,134,127,7,1.0,0.9477611940298507,1.0,0.992,0.9763779527559056,124,124,600.0,True,expected_name_sequence_match,
+R2x3_BP1_A5_2L69.cif,2L69,R2x3_BP1_A5,True,A,A,R2x3_BP1_A5,True,123,134,134,0,1.0,1.0,1.0,1.0,0.917910447761194,123,123,605.0,True,expected_name_sequence_match,
+R2x3_BP1_B9_2LCI.cif,2LCI,R2x3_BP1_B9,True,A,A,R2x3_BP1_B9,True,123,134,134,0,1.0,1.0,1.0,1.0,0.917910447761194,123,123,604.0,True,expected_name_sequence_match,
+R3x3_BP1_9_2L82.cif,2L82,R3x3_BP1_9,True,A,A,R3x3_BP1_9,True,151,162,162,0,1.0,1.0,1.0,1.0,0.9320987654320988,151,151,761.0,True,expected_name_sequence_match,
+R3x3_BP3_3_7KBQ.cif,7KBQ,R3x3_BP3_3,True,A,A,R3x3_BP3_3,True,126,135,135,0,1.0,1.0,1.0,1.0,0.9333333333333333,126,126,605.0,True,expected_name_sequence_match,
+Rsmn2x2_5_6_2N3Z.cif,2N3Z,Rsmn2x2_5_6,True,A,A,Rsmn2x2_5_6,True,87,99,99,0,1.0,1.0,1.0,1.0,0.8787878787878788,87,87,413.0,True,expected_name_sequence_match,
